@@ -1,0 +1,7 @@
+numpy>=1.26,<3
+scipy>=1.11,<2
+Pillow>=10,<13
+tqdm>=4.66,<5
+plyfile>=1,<2
+ifcopenshell==0.8.5
+huggingface_hub>=0.34,<2

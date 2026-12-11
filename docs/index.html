@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AutoRGB2BIM · Project and 3D explorer</title><meta name="description" content="Explore RGB and IFC reconstructions of ScanNet scene0000_00.">
+<link rel="stylesheet" href="site.css"></head><body>
+<header><div class="shell nav"><a class="wordmark" href="#top">Auto<span>RGB</span>2BIM</a><nav><a href="#explorer">Scene explorer</a><a href="#method">Method</a><a href="https://github.com/serdarch/AutoRGB2BIM">GitHub ↗</a></nav></div></header>
+<main id="top">
+<section class="shell hero"><div class="intro"><p class="journal">Automation in Construction <span> / </span> Article 107415</p>
+<h1>Automated<br><em>RGB-to-BIM</em></h1><p class="subtitle">VLM-guided reconstruction from 2D monocular RGB and video to IFC-typed 3D objects</p>
+<p class="authors">Serdar Erişen · Stavros Nousias<br>André Borrmann · Mansour Mehranfar</p>
+<div class="actions"><a class="button" href="#explorer">Explore the scene ↓</a><a class="paper" href="https://doi.org/10.1016/j.autcon.2026.107415">Read the paper ↗</a></div></div>
+<figure class="hero-media"><picture><source media="(prefers-reduced-motion: reduce)" srcset="media/poster.jpg"><img id="orbit" src="media/reconstruction-gsplat.gif" alt="Orbit of the reconstructed room, rendered from its RGB point cloud" width="960" height="672"></picture><figcaption><span>ScanNet v2 / scene0000_00</span><span>Gaussian render</span></figcaption></figure></section>
+<section class="shell" id="explorer"><div class="section-head"><div><h2>Scene explorer</h2><p id="help">Drag to orbit. Scroll to zoom. Use the layer selector to switch between RGB points and IFC geometry.</p></div>
+<div class="switch" role="group" aria-label="Select a reconstruction"><button data-view="reconstruction" aria-pressed="true">Reconstruction</button><button data-view="low-lod" aria-pressed="false">Low-LOD IFC</button></div></div>
+<iframe id="scene" title="Interactive reconstruction of scene0000_00" src="media/reconstruction.html" sandbox="allow-scripts" loading="lazy"></iframe>
+<div class="links"><a id="full" href="media/reconstruction.html" target="_blank" rel="noopener">Open full viewer ↗</a>
+<a href="https://colab.research.google.com/github/serdarch/AutoRGB2BIM/blob/main/notebooks/02_Inspect_and_Render_HF.ipynb">Open render notebook ↗</a><a id="dataset" hidden>Hugging Face dataset ↗</a></div></section>
+<section class="shell method" id="method"><div class="section-head"><div><h2>From RGB to IFC</h2><p>Perception, semantic routing, multi-view fusion and topology checks in the published framework.</p></div></div>
+<a href="media/graphical-abstract.webp"><img src="media/graphical-abstract.webp" alt="Six stages from monocular images through 3D fusion to IFC instantiation and topology diagnostics." width="1333" height="622" loading="lazy"></a>
+<div class="links"><a href="https://authors.elsevier.com/a/1oFIs3IhXN6y4a">Publisher share link ↗</a><a href="https://github.com/serdarch/AutoRGB2BIM/blob/main/supplementary/Supplementary_Material.pdf">Supplementary material ↗</a></div></section>
+</main><footer><div class="shell">AutoRGB2BIM <span>10.1016/j.autcon.2026.107415</span></div></footer><script src="site.js"></script></body></html>
