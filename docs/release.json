@@ -1,0 +1,16 @@
+{
+  "results": {
+    "repo_id": "serdarerisen/AutoRGB2BIM-demo",
+    "revision": "439c1798002587302eca91bf56fd27f545c7113e",
+    "prefix": "releases/scene0000_00/547e76213463e5340e3ee9a5",
+    "manifest_sha256": "547e76213463e5340e3ee9a5d23647383c7a36553e4454100fcba90cdf7dd957",
+    "private": false,
+    "gallery": {
+      "low-lod.gif": "gallery/low-lod.gif",
+      "low-lod.html": "gallery/low-lod.html",
+      "reconstruction-gsplat.gif": "gallery/reconstruction-gsplat.gif",
+      "reconstruction.gif": "gallery/reconstruction.gif",
+      "reconstruction.html": "gallery/reconstruction.html"
+    }
+  }
+}

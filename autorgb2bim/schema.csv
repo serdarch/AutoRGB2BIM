@@ -1,0 +1,21 @@
+ade_r,ade_g,ade_b,ade_name,scannetv2_name,s3dis_name,nyuv2_name,sunrgbd_name,bim_class,ifc_type,rgb_key
+120,120,120,wall,wall,wall,wall,wall,wall,IfcWall,120_120_120
+80,50,50,floor,floor,floor,floor,floor,floor,IfcSlab,80_50_50
+204,5,255,cabinet,cabinet,cabinet,cabinet,cabinet,casework,IfcFurniture,204_5_255
+230,230,230,bed,bed,table,bed,bed,furniture,IfcFurniture,230_230_230
+4,250,7,chair,chair,chair,chair,chair,furniture,IfcFurniture,4_250_7
+224,5,255,sofa,sofa,sofa,sofa,sofa,furniture,IfcFurniture,224_5_255
+235,255,7,table,table,table,table,table,furniture,IfcTable,235_255_7
+150,5,61,door,door,door,door,door,door,IfcDoor,150_5_61
+120,120,70,window,window,window,window,window,window,IfcWindow,120_120_70
+8,255,51,bookshelf,bookshelf,bookcase,shelf,bookshelf,casework,IfcFurniture,8_255_51
+255,6,82,picture,picture,board,picture,picture,finish,IfcCovering,255_6_82
+143,255,140,counter,counter,table,counter,counter,counter,IfcFurniture,143_255_140
+204,255,4,desk,desk,table,desk,desk,furniture,IfcTable,204_255_4
+255,51,7,curtain,curtain,wall,curtain,curtain,finish,IfcCovering,255_51_7
+204,70,3,refrigerator,refrigerator,cabinet,refrigerator,refrigerator,appliance,IfcElectricAppliance,204_70_3
+0,102,200,shower curtain,shower curtain,curtain,shower curtain,shower curtain,finish,IfcCovering,0_102_200
+61,230,250,toilet,toilet,furniture,toilet,toilet,sanitary,IfcSanitaryTerminal,61_230_250
+255,6,51,sink,sink,furniture,sink,sink,sanitary,IfcSanitaryTerminal,255_6_51
+11,102,255,bathtub,bathtub,furniture,bathtub,bathtub,sanitary,IfcSanitaryTerminal,11_102_255
+255,7,71,otherfurniture,otherfurniture,furniture,furniture,furniture,furniture,IfcFurniture,255_7_71
